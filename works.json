@@ -1,0 +1,142 @@
+[
+ {
+  "id": "ad-life-tracker",
+  "title": "تطبيق متتبع الحياة",
+  "cat": "app",
+  "desc": "تطبيق لتتبع المهام اليومية بنظام النقاط: حلقة إنجاز يومية، ومواقيت وتذكير تضيف النقاط تلقائياً، وعدّاد للأيام المتتالية.",
+  "file": "life-tracker.webp",
+  "link": "",
+  "sample": false,
+  "order": 300
+ },
+ {
+  "id": "app-tasmee",
+  "title": "تطبيق تسميع",
+  "cat": "app",
+  "desc": "تطبيق لمراجعة حفظ القرآن بالصوت: تسمّع فيكشف أخطاءك لحظة وقوعها.",
+  "file": "",
+  "link": "",
+  "sample": false,
+  "order": 299
+ },
+ {
+  "id": "app-soraty",
+  "title": "تطبيق سعراتي",
+  "cat": "app",
+  "desc": "تطبيق أندرويد لحساب السعرات: تكتب ما أكلت فيحسب سعراته بالذكاء الاصطناعي، ويرتبط بالساعة لقراءة الخطوات والسعرات المحروقة، وفيه منافسة مع الأصدقاء.",
+  "file": "saarati.webp",
+  "link": "",
+  "sample": false,
+  "order": 298
+ },
+ {
+  "id": "sample-arch",
+  "title": "مسقط أفقي لفيلا سكنية",
+  "cat": "arch",
+  "desc": "نموذج لمسقط أفقي لدور أرضي يوضح توزيع الفراغات والأبعاد الرئيسية.",
+  "file": "sample-arch.webp",
+  "link": "",
+  "sample": true,
+  "order": 100
+ },
+ {
+  "id": "sample-cad",
+  "title": "لوحة أوتوكاد تنفيذية",
+  "cat": "cad",
+  "desc": "نموذج لوحة أوتوكاد بطبقات منظمة وأبعاد وجدول بيانات اللوحة.",
+  "file": "sample-cad.webp",
+  "link": "",
+  "sample": true,
+  "order": 99
+ },
+ {
+  "id": "sample-draft",
+  "title": "واجهة وقطاع لمبنى دورين",
+  "cat": "draft",
+  "desc": "نموذج لرسم الواجهة الأمامية وقطاع رأسي مع المناسيب.",
+  "file": "sample-draft.webp",
+  "link": "",
+  "sample": true,
+  "order": 98
+ },
+ {
+  "id": "sample-struct",
+  "title": "تصميم إطار خرساني",
+  "cat": "struct",
+  "desc": "نموذج لمخطط إطار خرساني بالأعمدة والكمرات مع منحنى العزوم.",
+  "file": "sample-struct.webp",
+  "link": "",
+  "sample": true,
+  "order": 97
+ },
+ {
+  "id": "sample-boq",
+  "title": "جدول كميات أعمال الهيكل والتشطيب",
+  "cat": "boq",
+  "desc": "نموذج لجدول كميات خرسانة وحديد وبلوك وتشطيبات.",
+  "file": "sample-boq.webp",
+  "link": "",
+  "sample": true,
+  "order": 96
+ },
+ {
+  "id": "sample-calc",
+  "title": "نوتة حسابية لبلاطة مصمتة",
+  "cat": "calc",
+  "desc": "نموذج لنوتة حسابية توضح الأحمال والعزم وحساب حديد التسليح والتحقق من القص. الأرقام توضيحية.",
+  "file": "sample-calc.webp",
+  "link": "",
+  "sample": true,
+  "order": 95
+ },
+ {
+  "id": "sample-3d",
+  "title": "تصميم ثلاثي الأبعاد لفيلا",
+  "cat": "3d",
+  "desc": "نموذج لتصميم مجسم ثلاثي الأبعاد لمبنى سكني.",
+  "file": "sample-3d.webp",
+  "link": "",
+  "sample": true,
+  "order": 94
+ },
+ {
+  "id": "sample-report",
+  "title": "تقرير فني لمشروع سكني",
+  "cat": "report",
+  "desc": "نموذج لتصميم غلاف وصفحات تقرير فني برسوم بيانية.",
+  "file": "sample-report.webp",
+  "link": "",
+  "sample": true,
+  "order": 93
+ },
+ {
+  "id": "sample-brand",
+  "title": "هوية بصرية لمكتب مقاولات",
+  "cat": "brand",
+  "desc": "نموذج لهوية بصرية تشمل الشعار والألوان والخط، لاسم تجاري افتراضي.",
+  "file": "sample-brand.webp",
+  "link": "",
+  "sample": true,
+  "order": 92
+ },
+ {
+  "id": "sample-motion",
+  "title": "فيديو موشن جرافيك تعريفي",
+  "cat": "motion",
+  "desc": "نموذج لإطار من فيديو موشن جرافيك تعريفي.",
+  "file": "sample-motion.webp",
+  "link": "",
+  "sample": true,
+  "order": 91
+ },
+ {
+  "id": "sample-web",
+  "title": "موقع متجر إلكتروني",
+  "cat": "web",
+  "desc": "نموذج لتصميم واجهة موقع متجر إلكتروني متجاوب، لاسم تجاري افتراضي.",
+  "file": "sample-web.webp",
+  "link": "",
+  "sample": true,
+  "order": 90
+ }
+]
