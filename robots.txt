@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://alhouseenosama7-maker.github.io/sitemap.xml
+Sitemap: https://osama-alhouseen.github.io/sitemap.xml
